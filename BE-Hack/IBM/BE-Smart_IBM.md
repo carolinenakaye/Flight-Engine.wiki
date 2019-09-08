@@ -1,6 +1,6 @@
 <!-- Optional: Your company logo, modify height as needed, remove if not wanted -->
 <!-- If your logo file ends in jpg or jpeg, update the link below accordingly -->
-<img src="./logo.png" height="100"/>   
+<img src="logo.png" height="100"/>   
 
 # IBM
 <!-- What does your company do? What makes you interesting? Why should a team use your tech? Enter text below: -->
@@ -30,7 +30,7 @@ IBM will be on-site throughout the event to assist you.
 <!-- Add every member of your team here, provide as much detail as possible and use the format below -->
 <!-- Leave each <br/> where it is, they are used to make the formatting here nice! -->
 
-John Ibm <br/>
-Email: johnIbm@us.ibm.com <br/>
+Example Smith <br/>
+Email: Example@us.ibm.com <br/>
 
 
