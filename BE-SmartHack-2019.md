@@ -52,4 +52,4 @@ Learn more about each sponsor, their APIs, challenges and prizes by clicking on 
 5. [IBM](BE-Hack/IBM/IBM) - IBM Cloud is your one-stop cloud computing shop providing all the cloud solutions and cloud tools you need for developing and hosting your winning HackWars project.
 
 
-6. [Intel](BE-Hack/Intel/Intel) - Use the working examples of Face and Object Recognition, Emotions or Gender/Age to jumpstart your application using the Intel Dsitribution of OpenVINO toolkit.
+6. [Intel](Intel) - Use the working examples of Face and Object Recognition, Emotions or Gender/Age to jumpstart your application using the Intel Dsitribution of OpenVINO toolkit.
