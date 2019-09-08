@@ -1,6 +1,6 @@
 <!-- Optional: Your company logo, modify height as needed, remove if not wanted -->
 <!-- If your logo file ends in jpg or jpeg, update the link below accordingly -->
-<img src="./logo.png" height="100"/>   
+<img src="logo" height="100"/>   
 
 
 #Intel Corp
