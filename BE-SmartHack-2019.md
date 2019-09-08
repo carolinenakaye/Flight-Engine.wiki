@@ -40,16 +40,16 @@ Learn more about each sponsor, their APIs, challenges and prizes by clicking on 
 
 1. [Ntelicore](https://www.ntelicore.com)
 
-2. [Microsoft](BE-Hack/Microsoft/BE-Smart_Microsoft) - Develop a Mixed Reality solution that effectively uses the technology, solves a real problem, and can provide demonstrable business value. Could be delivered via any AR, MR, or VR device - phone, tablet, immersive headset, or Hololens.
+2. [Microsoft](BE-Smart_Microsoft) - Develop a Mixed Reality solution that effectively uses the technology, solves a real problem, and can provide demonstrable business value. Could be delivered via any AR, MR, or VR device - phone, tablet, immersive headset, or Hololens.
 
 
-3. [Teradata](BE-Hack/Teradata/BE-Smart_Teradata) - Teradata delivers real-time, intelligent answers, leveraging 100% of the relevant data, regardless of scale or volume of query. And we do it on-premises, in the cloud, and anywhere in between. It’s called Pervasive Data Intelligence.
+3. [Teradata](BE-Smart_Teradata) - Teradata delivers real-time, intelligent answers, leveraging 100% of the relevant data, regardless of scale or volume of query. And we do it on-premises, in the cloud, and anywhere in between. It’s called Pervasive Data Intelligence.
 
 
-4. [Mastercard](BE-Hack/Mastercard/BE-Smart_Mastercard) - Use Mastercard APIs to create new and seamless customer experiences: identify someone with advanced biometrics, provide personalized recommendations during travel, accept payments from any cards or pay someone in real time
+4. [Mastercard](BE-Smart_Mastercard) - Use Mastercard APIs to create new and seamless customer experiences: identify someone with advanced biometrics, provide personalized recommendations during travel, accept payments from any cards or pay someone in real time
 
 
-5. [IBM](BE-Hack/IBM/BE-Smart_IBM) - IBM Cloud is your one-stop cloud computing shop providing all the cloud solutions and cloud tools you need for developing and hosting your winning HackWars project.
+5. [IBM](BE-Smart_IBM) - IBM Cloud is your one-stop cloud computing shop providing all the cloud solutions and cloud tools you need for developing and hosting your winning HackWars project.
 
 
-6. [Intel](BE-Hack/Intel/BE-Smart_Intel) - Use the working examples of Face and Object Recognition, Emotions or Gender/Age to jumpstart your application using the Intel Dsitribution of OpenVINO toolkit.
+6. [Intel](BE-Smart_Intel) - Use the working examples of Face and Object Recognition, Emotions or Gender/Age to jumpstart your application using the Intel Dsitribution of OpenVINO toolkit.
