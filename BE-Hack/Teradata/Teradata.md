@@ -1,6 +1,6 @@
 <!-- Optional: Your company logo, modify height as needed, remove if not wanted -->
 <!-- If your logo file ends in jpg or jpeg, update the link below accordingly -->
-<img src="./logo.jpg" height="100"/>   
+<img src="logoTeradata.jpg" height="100"/>   
 
 # Teradata
 <!-- What does your company do? What makes you interesting? Why should a team use your tech? Enter text below: -->
