@@ -1,6 +1,6 @@
 <!-- Optional: Your company logo, modify height as needed, remove if not wanted -->
 <!-- If your logo file ends in jpg or jpeg, update the link below accordingly -->
-<img src="logoIBM" height="100"/>   
+<img src="logoIBM.png" height="100"/>   
 
 # IBM
 <!-- What does your company do? What makes you interesting? Why should a team use your tech? Enter text below: -->

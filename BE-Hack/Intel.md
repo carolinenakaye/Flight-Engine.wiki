@@ -1,9 +1,9 @@
 <!-- Optional: Your company logo, modify height as needed, remove if not wanted -->
 <!-- If your logo file ends in jpg or jpeg, update the link below accordingly -->
-<img src="logoIntel" height="100"/>   
+<img src="logoIntel.png" height="100"/>   
 
 
-#Intel Corp
+# Intel Corp
 <!-- What does your company do? What makes you interesting? Why should a team use your tech? Enter text below: --> 
 Do you want to easily add Computer Vision to your Hackwars Entry. Intel's OpenVINO toolkit optimizes Inference at the Edge using trained neural networks to add Vision as a Sensor.  Use the working examples of Face and Object Recognition, Emotions  or Gender/Age to jumpstart your application.
 
@@ -17,7 +17,7 @@ _Arriving Soon_
 
 # Getting Started
 <!-- How do teams use your tech? Do you have links to resources? Are there directories here that include sample projects? Enter text below: -->
-<img src="./logo2.png" height= "60"/>
+<img src="logo2Intel.png" height= "60"/>
 
 Optimized Inference at the Edge with Intel® Tools and Technologies  : *https://github.com/intel-iot-devkit/smart-video-workshop*
 
