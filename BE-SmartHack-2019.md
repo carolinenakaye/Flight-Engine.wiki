@@ -60,7 +60,7 @@ Learn more about each sponsor, their APIs, challenges and prizes by clicking on 
 4. [Mastercard](https://github.com/carolinenakaye/BE-Smart-Hack/blob/master/Sponsors/Mastercard.md) - Use Mastercard APIs to create new and seamless customer experiences: identify someone with advanced biometrics, provide personalized recommendations during travel, accept payments from any cards or pay someone in real time
 
 
-5. [IBM](https://github.com/carolinenakaye/BE-Smart-Hack/blob/master/Sponsors/IBM.md) - IBM Cloud is your one-stop cloud computing shop providing all the cloud solutions and cloud tools you need for developing and hosting your winning HackWars project.
+5. [IBM](https://github.com/carolinenakaye/BE-Smart-Hack/blob/master/Sponsors/IBM.md) - IBM Cloud is your one-stop cloud computing shop providing all the cloud solutions and cloud tools you need for developing and hosting your winning hackathon project.
 
 
 6. [Intel](https://github.com/carolinenakaye/BE-Smart-Hack/blob/master/Sponsors/Intel.md) - Use the working examples of Face and Object Recognition, Emotions or Gender/Age to jumpstart your application using the Intel Dsitribution of OpenVINO toolkit.
