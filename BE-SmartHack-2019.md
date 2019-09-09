@@ -3,21 +3,24 @@
 </p>
 
 # BE Smart Hack Challenge
-Thousands of people fly American each and every day. This awesome responsibility opens the door to incredible opportunities. Help us elevate the customer travel experience, boost operational efficiences and employee performance (baggage handling, gate agents, etc.), or enhance American's brand image with your innovative hacks!
+Thousands of people fly American each and every day. This awesome responsibility opens the door to incredible opportunities. Help us elevate the customer travel experience, boost operational efficiences, improve employee performance (baggage handling, gate agents, etc.) or enhance American's brand image with your innovative hacks!
 
 ## General Rules
 Attendees and hacks must adhere to **all** event rules and policies. We reserve the right to perform a technical inspection for any hack.
 
 ## Judging Criteria
-* **25%** - Likelihood of your app improving customer experience, boosting operational efficiences and employee performance, or enhancing brand image
+* **25%** - Likelihood of your app improving customer experience, boosting operational efficiences, improving employee performance or enhancing brand image
 * **25%** - Look and Feel
 * **25%** - Functionality
-* **25%**  - API Utilization (use [our Flight Engine](../) or some other source of data)
+* **25%**  - API Utilization (use our [ Flight Engine](../) or some other source of data)
 
 ## Prizes
 Each team member from the top three teams will receive prizes according to the following:
+
 * **1st Place** - Miles for (2) round trip economy airfare tickets to most European cities where American flies OR (1) round trip economy ticket to most Asia/Australia/New Zealand cities where American flies (100,000 AAdvantage Miles)<sup>1</sup>
+
 * **2nd Place** - Miles for (1) round trip economy airfare tickets to most European cities where American flies OR (2) round trip economy tickets to any domestic city where American flies, including Hawaii and Alaska (50,000 AAdvantage Miles)<sup>1</sup>
+
 * **3rd Place** - Miles for (1) round trip economy ticket to any domestic city where American flies, including Hawaii and Alaska (25,000 AAdvantage Miles)<sup>1</sup>
 
 <sup>1</sup> Nominal service fee for booking travel is not included. Miles must be redeemed in the *MileSAAver* category of service to obtain tickets to the regions mentioned above.
@@ -34,11 +37,19 @@ Want to have some fun while getting a chance to win some awesome prizes? Check o
 - Second Place: _Arriving Soon_
 - Third Place: _Arriving Soon_
 
+### Sample Flight Search applications
+
+Here are three sample applications to help you get started. These applications make an API request to our Flight Engine and can provide a framework for your team use.
+
+
+- [iOS](https://github.com/carolinenakaye/BE-Smart-Hack/tree/master/flight-search-ios) 
+- [Android](https://github.com/carolinenakaye/BE-Smart-Hack/tree/master/flight-search-android)
+- [Web](https://github.com/carolinenakaye/BE-Smart-Hack/tree/master/flight-search-web)
 
 ## Sponsors
 Learn more about each sponsor, their APIs, challenges and prizes by clicking on the hyperlinks below.
 
-1. [Ntelicore](https://www.ntelicore.com)
+1. [Ntelicore](https://www.ntelicore.com) - [TODO]
 
 2. [Microsoft](https://github.com/carolinenakaye/BE-Smart-Hack/blob/master/Sponsors/IBM.md) - Develop a Mixed Reality solution that effectively uses the technology, solves a real problem, and can provide demonstrable business value. Could be delivered via any AR, MR, or VR device - phone, tablet, immersive headset, or Hololens.
 
