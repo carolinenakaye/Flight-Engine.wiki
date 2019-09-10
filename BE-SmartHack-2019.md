@@ -47,8 +47,6 @@ One lucky team will be invited to participate in Hack Wars VII, an American Airl
 Want to have some fun while getting a chance to win some awesome prizes? Check out our paper airplane contest: [So you think you can fly?](So-You-Think-You-Can-Fly%3F-✈%EF%B8%8F)
 
 - First Place: **Apple AirPods**
-- Second Place: _Arriving Soon_
-- Third Place: _Arriving Soon_
 
 ### Sample Flight Search applications
 
@@ -74,6 +72,6 @@ Learn more about each sponsor, their APIs, challenges and prizes by clicking on 
 4. [GitHub](https://github.com/carolinenakaye/BE-Smart-Hack/blob/master/Sponsors/GitHub.md) - GitHub provides hosting for software development version control using Git
 
 
-5. [Intel](https://github.com/carolinenakaye/BE-Smart-Hack/blob/master/Sponsors/Intel.md) - Use the working examples of Face and Object Recognition, Emotions or Gender/Age to jumpstart your application using the Intel Dsitribution of OpenVINO toolkit.
+5. [Dynatrace](https://github.com/carolinenakaye/BE-Smart-Hack/blob/master/Sponsors/Dynatrace.md) - Dynatrace provides application performance management, artificial intelligence for operations, cloud infrastructure monitoring, and digital experience management, with products for the information technology departments and digital business owners of medium and large businesses.
 
 6. [Ntelicor](https://ntelicor.com) - Ntelicor is an IT Staffing and Solutions company.
