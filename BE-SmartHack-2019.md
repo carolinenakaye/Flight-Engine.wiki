@@ -62,18 +62,18 @@ Here are three sample applications to help you get started. These applications m
 ## Sponsors
 Learn more about each sponsor, their APIs, challenges and prizes by clicking on the hyperlinks below.
 
-1. [Ntelicor](https://ntelicor.com) - Ntelicor is an IT Staffing and Solutions company.
 
-2. [Microsoft](https://github.com/carolinenakaye/BE-Smart-Hack/blob/master/Sponsors/IBM.md) - Develop a Mixed Reality solution that effectively uses the technology, solves a real problem, and can provide demonstrable business value. Could be delivered via any AR, MR, or VR device - phone, tablet, immersive headset, or Hololens.
+1. [Mastercard](https://github.com/carolinenakaye/BE-Smart-Hack/blob/master/Sponsors/Mastercard.md) - Use Mastercard APIs to create new and seamless customer experiences: identify someone with advanced biometrics, provide personalized recommendations during travel, accept payments from any cards or pay someone in real time
+
+2. [Microsoft](https://github.com/carolinenakaye/BE-Smart-Hack/blob/master/Sponsors/Microsoft.md) - Microsoft builds world class software supporting Enterprise Business in three Clouds (Azure, Office 365 and Dynamics 365). 
 
 
 3. [Teradata](https://github.com/carolinenakaye/BE-Smart-Hack/blob/master/Sponsors/Teradata.md) - Teradata delivers real-time, intelligent answers, leveraging 100% of the relevant data, regardless of scale or volume of query. And we do it on-premises, in the cloud, and anywhere in between. It’s called Pervasive Data Intelligence.
 
 
-4. [Mastercard](https://github.com/carolinenakaye/BE-Smart-Hack/blob/master/Sponsors/Mastercard.md) - Use Mastercard APIs to create new and seamless customer experiences: identify someone with advanced biometrics, provide personalized recommendations during travel, accept payments from any cards or pay someone in real time
+4. [GitHub](https://github.com/carolinenakaye/BE-Smart-Hack/blob/master/Sponsors/GitHub.md) - GitHub provides hosting for software development version control using Git
 
 
-5. [GitHub](https://github.com/carolinenakaye/BE-Smart-Hack/blob/master/Sponsors/GitHub.md) - GitHub provides hosting for software development version control using Git
+5. [Intel](https://github.com/carolinenakaye/BE-Smart-Hack/blob/master/Sponsors/Intel.md) - Use the working examples of Face and Object Recognition, Emotions or Gender/Age to jumpstart your application using the Intel Dsitribution of OpenVINO toolkit.
 
-
-6. [Intel](https://github.com/carolinenakaye/BE-Smart-Hack/blob/master/Sponsors/Intel.md) - Use the working examples of Face and Object Recognition, Emotions or Gender/Age to jumpstart your application using the Intel Dsitribution of OpenVINO toolkit.
+6. [Ntelicor](https://ntelicor.com) - Ntelicor is an IT Staffing and Solutions company.
