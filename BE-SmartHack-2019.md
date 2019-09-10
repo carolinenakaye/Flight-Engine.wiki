@@ -17,11 +17,24 @@ Attendees and hacks must adhere to **all** event rules and policies. We reserve 
 ## Prizes
 Each team member from the top three teams will receive prizes according to the following:
 
-* **1st Place** - Miles for (2) round trip economy airfare tickets to most European cities where American flies OR (1) round trip economy ticket to most Asia/Australia/New Zealand cities where American flies (100,000 AAdvantage Miles)<sup>1</sup>
+* **1st Place** 
+	- Miles for (2) round trip economy airfare tickets to most European cities where American flies OR (1) round trip economy ticket to most Asia/Australia/New Zealand cities where American flies (100,000 AAdvantage Miles)<sup>1</sup>
+	- $1500 Scholarship For Spring Semester
+	- AA Branded Computer Backpack
+	- AA Branded Headphones
 
-* **2nd Place** - Miles for (1) round trip economy airfare tickets to most European cities where American flies OR (2) round trip economy tickets to any domestic city where American flies, including Hawaii and Alaska (50,000 AAdvantage Miles)<sup>1</sup>
 
-* **3rd Place** - Miles for (1) round trip economy ticket to any domestic city where American flies, including Hawaii and Alaska (25,000 AAdvantage Miles)<sup>1</sup>
+* **2nd Place** 
+	- Miles for (1) round trip economy airfare tickets to most European cities where American flies OR (2) round trip economy tickets to any domestic city where American flies, including Hawaii and Alaska (75,000 AAdvantage Miles)<sup>1</sup>
+	- $1250 Scholarship For Spring Semester
+	- AA Branded Computer Backpack
+	- AA Branded Headphones
+
+* **3rd Place** 
+	- Miles for (1) round trip economy ticket to any domestic city where American flies, including Hawaii and Alaska (50,000 AAdvantage Miles)<sup>1</sup>
+	- $1000 Scholarship For Spring Semester
+	- AA Branded Computer Backpack
+	- AA Branded Headphones
 
 <sup>1</sup> Nominal service fee for booking travel is not included. Miles must be redeemed in the *MileSAAver* category of service to obtain tickets to the regions mentioned above.
 
