@@ -62,7 +62,7 @@ Here are three sample applications to help you get started. These applications m
 ## Sponsors
 Learn more about each sponsor, their APIs, challenges and prizes by clicking on the hyperlinks below.
 
-1. [Ntelicor](https://ntelicor.com) - Ntelicore is an IT Staffing and Solutions company.
+1. [Ntelicor](https://ntelicor.com) - Ntelicor is an IT Staffing and Solutions company.
 
 2. [Microsoft](https://github.com/carolinenakaye/BE-Smart-Hack/blob/master/Sponsors/IBM.md) - Develop a Mixed Reality solution that effectively uses the technology, solves a real problem, and can provide demonstrable business value. Could be delivered via any AR, MR, or VR device - phone, tablet, immersive headset, or Hololens.
 
